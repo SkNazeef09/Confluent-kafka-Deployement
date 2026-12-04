@@ -38,6 +38,8 @@ Suites: stable
 Components: main
 Architectures: $(dpkg --print-architecture)
 Signed-by: /etc/apt/keyrings/confluent.gpg
+
+
 Types: deb
 URIs: https://packages.confluent.io/clients/deb/
 Suites: ${CP_DIST}
